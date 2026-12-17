@@ -55,3 +55,5 @@ done
 
 yq ea '[.]' -o json $OUT/data/*.json > $OUT/data.json
 rm -rf $OUT/data
+python3 scripts/contact_sheet.py
+python3 -B scripts/test_contact_sheet.py

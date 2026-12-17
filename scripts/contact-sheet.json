@@ -1,0 +1,10 @@
+[
+  [{"src":"pleiades", "zoom":1.22, "x":0.51}, {"src":"m78"}],
+  [{"src":"ctb1", "zoom":1.88}, {"src":"lowers"}],
+  [{"src":"pacman", "zoom":1.18, "x":0.49}, {"src":"rosette_sho"}],
+  [{"src":"horsehead_and_flame", "zoom":1.75}, {"src":"taurus-dark-cloud"}],
+  [{"src":"rosette", "zoom":1.17}, {"src":"ic1396"}],
+  [{"src":"andromeda"}, {"src":"triangulum_galaxy"}],
+  [{"src":"dolphin-head", "zoom":1.78, "x":0.618}, {"src":"cosmic-bat"}],
+  [{"src":"cygnus-loop", "zoom":1.1}, {"src":"north-america"}]
+]
