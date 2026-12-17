@@ -8,18 +8,6 @@ OUT="./dist/generated/"
 rm -rf $OUT
 mkdir -p $OUT/data $OUT/fullres $OUT/halfres $OUT/social
 
-pids=()
-
-cleanup() {
-    echo "Cleaning up"
-    for pid in ${pids[*]}; do
-        echo "Killing $pid"
-        kill $pid 2> /dev/null
-    done
-}
-
-trap cleanup TERM INT
-
 convert=convert
 if [ -x "$(command -v magick)" ]; then
     convert=magick
@@ -39,34 +27,14 @@ for file in $(find ./data -name '*.png'); do
     cp -v "$file" "$OUT/fullres/$(basename $file)"
 done
 
-pids=()
-
-##########################
-# WebP + OpenGraph halfres
-##########################
-for file in $(find ./$OUT/fullres -name '*.png'); do
-    name=$(basename $file)
-    $convert $file -quality 50 -resize 50% "$OUT/halfres/${name%.*}.webp" &
-    pids+=($!)
-    echo "Converting $name to WebP"
-    $convert $file -quality 50 -background "transparent" -resize x630 -gravity center -extent 1200x630 "$OUT/social/${name%.*}.webp" &
-    pids+=($!)
-    # JPEG too: Slack and some other link unfurlers don't show WebP
-    $convert $file -quality 85 -background black -resize x630 -gravity center -extent 1200x630 "$OUT/social/${name%.*}.jpg" &
-    pids+=($!)
-    echo "Converting $name to OpenGraph"
-done
-
-total_jobs=${#pids[*]}
-
-while [ ${#pids[*]} -gt 0 ]; do
-    echo "Waiting for ${#pids[*]} jobs to finish"
-    for pid in ${pids[*]}; do
-        if ! kill -0 $pid 2> /dev/null; then
-            pids=(${pids[@]/$pid})
-        fi
-    done
-    sleep 5
+for file in "$OUT"/fullres/*.png; do
+    name=$(basename "$file" .png)
+    echo "Converting $name to WebP and OpenGraph"
+    "$convert" "$file" \
+        \( +clone -quality 50 -resize 50% -write "$OUT/halfres/$name.webp" +delete \) \
+        -background transparent -resize x630 -gravity center -extent 1200x630 \
+        -quality 50 -write "$OUT/social/$name.webp" \
+        -background black -alpha remove -alpha off -quality 85 "$OUT/social/$name.jpg"
 done
 
 ##########################
