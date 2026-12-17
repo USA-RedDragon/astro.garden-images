@@ -1,0 +1,20 @@
+{
+    "title": "Leo Triplet",
+    "annotated": true,
+    "filters": [
+        "red",
+        "green",
+        "blue"
+    ],
+    "frames": {
+        "red": 54,
+        "green": 51,
+        "blue": 55
+    },
+    "integrationSeconds": {
+        "red": 300,
+        "green": 300,
+        "blue": 300
+    },
+    "text": "The Leo Triplet is a group of three galaxies: M65, M66, and NGC 3628."
+}

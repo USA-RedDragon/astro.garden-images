@@ -1,0 +1,33 @@
+{
+    "title": "Garlic Nebula (CTB 1)",
+    "annotated": true,
+    "filters": [
+        "red",
+        "green",
+        "blue",
+        "ha",
+        "oiii"
+    ],
+    "frames": {
+        "red": 583,
+        "green": 26,
+        "blue": 25,
+        "ha": 175,
+        "oiii": 125
+    },
+    "integrationSeconds": {
+        "red": 128.95368782161236,
+        "green": 300,
+        "blue": 300,
+        "ha": 600,
+        "oiii": 600
+    },
+    "totalIntegrationSeconds": {
+        "red": 75180,
+        "green": 7800,
+        "blue": 7500,
+        "ha": 105000,
+        "oiii": 75000
+    },
+    "text": "CTB 1, also known as Abell 85, is a supernova remnant in Cassiopeia."
+}

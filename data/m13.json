@@ -1,6 +1,23 @@
 {
     "title": "M13",
-    "wip": true,
     "annotated": true,
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue"
+    ],
+    "frames": {
+        "luminance": 9,
+        "red": 9,
+        "green": 9,
+        "blue": 6
+    },
+    "integrationSeconds": {
+        "luminance": 300,
+        "red": 300,
+        "green": 300,
+        "blue": 300
+    },
     "text": "Messier 13 or M13, also designated NGC 6205 and sometimes called the Great Globular Cluster in Hercules or the Hercules Globular Cluster, is a globular cluster of several hundred thousand stars in the constellation of Hercules."
 }

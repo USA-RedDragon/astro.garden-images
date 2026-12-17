@@ -1,6 +1,20 @@
 {
-    "title": "Heart and Soul Nebulae (HSO)",
+    "title": "Heart and Soul Nebulae (SHO)",
     "annotated": true,
-    "wip": true,
+    "filters": [
+        "ha",
+        "sii",
+        "oiii"
+    ],
+    "frames": {
+        "ha": 46,
+        "sii": 47,
+        "oiii": 36
+    },
+    "integrationSeconds": {
+        "ha": 600,
+        "sii": 600,
+        "oiii": 600
+    },
     "text": "The Heart Nebula, or IC 1805, is some 7500 light years away from Earth and is located in the Perseus Arm of the Galaxy in the constellation Cassiopeia. It is an emission nebula showing glowing ionized hydrogen gas and darker dust lanes."
 }

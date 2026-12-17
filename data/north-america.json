@@ -1,13 +1,19 @@
 {
     "title": "North America and Pelican Nebulae",
     "annotated": true,
-    "filters": ["luminance", "red", "green", "blue", "ha"],
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue",
+        "ha"
+    ],
     "frames": {
-        "luminance": 68,
-        "red": 60,
-        "green": 66,
-        "blue": 47,
-        "ha": 74
+        "luminance": 47,
+        "red": 46,
+        "green": 44,
+        "blue": 42,
+        "ha": 114
     },
     "integrationSeconds": {
         "luminance": 300,

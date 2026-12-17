@@ -1,6 +1,26 @@
 {
     "title": "Dolphin Head Nebula",
     "annotated": true,
-    "wip": true,
-    "text": "The Dolphin Head Nebula, or Sharpless 308, is a bubble-like nebula surrounding a Wolf-Rayet star called EZ Canis Majoris. The star shed off its outer hydrogen layer, causing the structure."
+    "filters": [
+        "red",
+        "green",
+        "blue",
+        "ha",
+        "oiii"
+    ],
+    "frames": {
+        "red": 4,
+        "green": 2,
+        "blue": 5,
+        "ha": 87,
+        "oiii": 63
+    },
+    "integrationSeconds": {
+        "red": 300,
+        "green": 300,
+        "blue": 300,
+        "ha": 600,
+        "oiii": 600
+    },
+    "text": "Winds from the Wolf-Rayet star EZ Canis Majoris formed the shell of the Dolphin Head Nebula (Sh2-308)."
 }

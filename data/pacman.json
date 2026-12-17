@@ -1,0 +1,20 @@
+{
+    "title": "Pacman Nebula",
+    "annotated": true,
+    "filters": [
+        "ha",
+        "oiii",
+        "sii"
+    ],
+    "frames": {
+        "ha": 42,
+        "oiii": 17,
+        "sii": 38
+    },
+    "integrationSeconds": {
+        "ha": 600,
+        "oiii": 600,
+        "sii": 600
+    },
+    "text": "The Pacman Nebula (NGC 281) is a star-forming cloud whose dark dust gives it its distinctive shape."
+}

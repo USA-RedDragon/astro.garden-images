@@ -1,6 +1,29 @@
 {
     "title": "Double Cluster",
     "annotated": true,
-    "wip": true,
-    "text": "The Double Cluster, or Caldwell 14, is a pair of globular star clusters in the constellation Perseus. The clusters are approximately 7,500 lightyears away from Earth."
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue"
+    ],
+    "frames": {
+        "luminance": 45,
+        "red": 226,
+        "green": 51,
+        "blue": 42
+    },
+    "integrationSeconds": {
+        "luminance": 300,
+        "red": 209.46902654867256,
+        "green": 300,
+        "blue": 300
+    },
+    "totalIntegrationSeconds": {
+        "luminance": 13500,
+        "red": 47340,
+        "green": 15300,
+        "blue": 12600
+    },
+    "text": "The Double Cluster in Perseus consists of two open star clusters, NGC 869 and NGC 884."
 }

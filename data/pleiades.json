@@ -1,15 +1,17 @@
 {
     "title": "Pleiades",
     "annotated": true,
-    "filters": ["luminance", "red", "green", "blue"],
+    "filters": [
+        "red",
+        "green",
+        "blue"
+    ],
     "frames": {
-        "luminance": 27,
-        "red": 66,
-        "green": 68,
-        "blue": 68
+        "red": 71,
+        "green": 67,
+        "blue": 62
     },
     "integrationSeconds": {
-        "luminance": 300,
         "red": 300,
         "green": 300,
         "blue": 300

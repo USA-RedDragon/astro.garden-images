@@ -1,0 +1,33 @@
+{
+    "title": "Lower’s Nebula",
+    "annotated": true,
+    "filters": [
+        "red",
+        "green",
+        "blue",
+        "ha",
+        "oiii"
+    ],
+    "frames": {
+        "red": 12,
+        "green": 8,
+        "blue": 8,
+        "ha": 11,
+        "oiii": 11
+    },
+    "integrationSeconds": {
+        "red": 500,
+        "green": 600,
+        "blue": 600,
+        "ha": 600,
+        "oiii": 600
+    },
+    "totalIntegrationSeconds": {
+        "red": 6000,
+        "green": 4800,
+        "blue": 4800,
+        "ha": 6600,
+        "oiii": 6600
+    },
+    "text": "Lower’s Nebula (Sh2-261) is a cloud of glowing hydrogen."
+}

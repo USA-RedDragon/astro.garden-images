@@ -1,0 +1,29 @@
+{
+    "title": "California Nebula",
+    "annotated": true,
+    "filters": [
+        "red",
+        "green",
+        "blue",
+        "ha",
+        "oiii",
+        "sii"
+    ],
+    "frames": {
+        "red": 56,
+        "green": 54,
+        "blue": 50,
+        "ha": 49,
+        "oiii": 37,
+        "sii": 46
+    },
+    "integrationSeconds": {
+        "red": 300,
+        "green": 300,
+        "blue": 300,
+        "ha": 600,
+        "oiii": 600,
+        "sii": 600
+    },
+    "text": "The California Nebula (NGC 1499) is an emission nebula named for its resemblance to the shape of California."
+}

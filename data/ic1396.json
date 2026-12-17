@@ -1,0 +1,26 @@
+{
+    "title": "Elephant’s Trunk Nebula (IC 1396)",
+    "annotated": true,
+    "filters": [
+        "red",
+        "green",
+        "blue",
+        "ha",
+        "oiii"
+    ],
+    "frames": {
+        "red": 64,
+        "green": 68,
+        "blue": 65,
+        "ha": 58,
+        "oiii": 61
+    },
+    "integrationSeconds": {
+        "red": 300,
+        "green": 300,
+        "blue": 300,
+        "ha": 600,
+        "oiii": 600
+    },
+    "text": "IC 1396 is a star-forming region that includes the dark column known as the Elephant’s Trunk."
+}

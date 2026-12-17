@@ -1,0 +1,29 @@
+{
+    "title": "M78",
+    "annotated": true,
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue"
+    ],
+    "frames": {
+        "luminance": 24,
+        "red": 69,
+        "green": 54,
+        "blue": 77
+    },
+    "integrationSeconds": {
+        "luminance": 300,
+        "red": 249.56521739130434,
+        "green": 300,
+        "blue": 265.7142857142857
+    },
+    "totalIntegrationSeconds": {
+        "luminance": 7200,
+        "red": 17220,
+        "green": 16200,
+        "blue": 20460
+    },
+    "text": "Messier 78 is a reflection nebula in the constellation Orion."
+}

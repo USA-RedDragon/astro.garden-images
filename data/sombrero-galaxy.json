@@ -1,0 +1,20 @@
+{
+    "title": "Sombrero Galaxy",
+    "annotated": true,
+    "filters": [
+        "red",
+        "green",
+        "blue"
+    ],
+    "frames": {
+        "red": 52,
+        "green": 47,
+        "blue": 52
+    },
+    "integrationSeconds": {
+        "red": 300,
+        "green": 300,
+        "blue": 300
+    },
+    "text": "The Sombrero Galaxy (M104) has a bright central bulge ringed by a prominent dust lane."
+}

@@ -1,20 +1,37 @@
 {
     "title": "Cygnus Loop",
     "annotated": true,
-    "filters": ["red", "green", "blue", "ha", "oiii"],
+    "filters": [
+        "red",
+        "green",
+        "blue",
+        "ha",
+        "oiii",
+        "sii"
+    ],
     "frames": {
-        "red": 357,
-        "green": 315,
-        "blue": 333,
-        "ha": 324,
-        "oiii": 326
+        "red": 599,
+        "green": 325,
+        "blue": 321,
+        "ha": 511,
+        "oiii": 488,
+        "sii": 543
     },
     "integrationSeconds": {
-        "red": 300,
+        "red": 240.5008347245409,
         "green": 300,
         "blue": 300,
         "ha": 600,
-        "oiii": 600
+        "oiii": 600,
+        "sii": 588.9502762430939
+    },
+    "totalIntegrationSeconds": {
+        "red": 144060,
+        "green": 97500,
+        "blue": 96300,
+        "ha": 306600,
+        "oiii": 292800,
+        "sii": 319800
     },
     "text": "The Cygnus Loop is the remnant of a star that exploded some 10,000 to 20,000 years ago in the constellation Cygnus; its brightest arcs are the Veil Nebula."
 }

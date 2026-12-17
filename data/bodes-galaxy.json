@@ -1,0 +1,33 @@
+{
+    "title": "Bode’s Galaxy and the Cigar Galaxy",
+    "annotated": true,
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue",
+        "ha"
+    ],
+    "frames": {
+        "luminance": 7,
+        "red": 9,
+        "green": 8,
+        "blue": 9,
+        "ha": 27
+    },
+    "integrationSeconds": {
+        "luminance": 248.57142857142858,
+        "red": 273.3333333333333,
+        "green": 255,
+        "blue": 273.3333333333333,
+        "ha": 600
+    },
+    "totalIntegrationSeconds": {
+        "luminance": 1740,
+        "red": 2460,
+        "green": 2040,
+        "blue": 2460,
+        "ha": 16200
+    },
+    "text": "Bode’s Galaxy (M81) is the spiral galaxy seen here alongside M82 and NGC 3077."
+}

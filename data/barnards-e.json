@@ -1,0 +1,29 @@
+{
+    "title": "Barnard’s E",
+    "annotated": true,
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue"
+    ],
+    "frames": {
+        "luminance": 73,
+        "red": 26,
+        "green": 81,
+        "blue": 72
+    },
+    "integrationSeconds": {
+        "luminance": 234.24657534246575,
+        "red": 565.3846153846154,
+        "green": 396.2962962962963,
+        "blue": 395.8333333333333
+    },
+    "totalIntegrationSeconds": {
+        "luminance": 17100,
+        "red": 14700,
+        "green": 32100,
+        "blue": 28500
+    },
+    "text": "Barnard’s E consists of two dark clouds, Barnard 142 and 143, that block the light of the stars behind them."
+}

@@ -1,6 +1,33 @@
 {
     "title": "Orion Nebula",
-    "wip": true,
     "annotated": true,
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue",
+        "ha"
+    ],
+    "frames": {
+        "luminance": 92,
+        "red": 85,
+        "green": 90,
+        "blue": 84,
+        "ha": 132
+    },
+    "integrationSeconds": {
+        "luminance": 196.30434782608697,
+        "red": 189.88235294117646,
+        "green": 194,
+        "blue": 195,
+        "ha": 356.3636363636364
+    },
+    "totalIntegrationSeconds": {
+        "luminance": 18060,
+        "red": 16140,
+        "green": 17460,
+        "blue": 16380,
+        "ha": 47040
+    },
     "text": "The Orion Nebula is one of the brightest nebulae in the night sky, and is visible to the naked eye. It is a diffuse nebula located in the Milky Way, in the constellation of Orion, south of Orion's Belt."
 }

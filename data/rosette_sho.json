@@ -1,6 +1,20 @@
 {
     "title": "Rosette Nebula (SHO)",
-    "wip": true,
     "annotated": true,
+    "filters": [
+        "ha",
+        "sii",
+        "oiii"
+    ],
+    "frames": {
+        "ha": 30,
+        "sii": 32,
+        "oiii": 20
+    },
+    "integrationSeconds": {
+        "ha": 600,
+        "sii": 600,
+        "oiii": 600
+    },
     "text": "The Rosette Nebula is a large, circular nebula located in the constellation of Monoceros, about 5,200 light-years away."
 }

@@ -2,22 +2,32 @@
     "title": "Triangulum Galaxy",
     "annotated": true,
     "filters": [
+        "luminance",
         "red",
         "green",
         "blue",
         "ha"
     ],
     "frames": {
-        "red": 21,
-        "green": 28,
-        "blue": 34,
-        "ha": 22
+        "luminance": 86,
+        "red": 37,
+        "green": 38,
+        "blue": 102,
+        "ha": 228
     },
     "integrationSeconds": {
-        "red": 300,
-        "green": 300,
-        "blue": 300,
-        "ha": 600
+        "luminance": 293.0232558139535,
+        "red": 283.7837837837838,
+        "green": 287.36842105263156,
+        "blue": 258.8235294117647,
+        "ha": 381.57894736842104
+    },
+    "totalIntegrationSeconds": {
+        "luminance": 25200,
+        "red": 10500,
+        "green": 10920,
+        "blue": 26400,
+        "ha": 87000
     },
     "text": "The Triangulum Galaxy or Messier 33 is a spiral galaxy about 2.73 million lightyears away. It is the third largest galaxy in our local galaxy group behind the Andromeda Galaxy and the Milky Way."
 }

@@ -1,6 +1,20 @@
 {
     "title": "Taurus Dark Cloud",
-    "wip": false,
     "annotated": true,
-    "text": "The Taurus Dark Cloud (or Barnard 22) makes up a portion of the Taurus Molecular Cloud."
+    "filters": [
+        "red",
+        "green",
+        "blue"
+    ],
+    "frames": {
+        "red": 67,
+        "green": 71,
+        "blue": 73
+    },
+    "integrationSeconds": {
+        "red": 300,
+        "green": 300,
+        "blue": 300
+    },
+    "text": "Dark lanes in the Taurus Molecular Cloud obscure the stars behind them."
 }

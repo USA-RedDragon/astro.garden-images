@@ -1,0 +1,23 @@
+{
+    "title": "Fox Fur Nebula (NGC 2264)",
+    "annotated": true,
+    "filters": [
+        "red",
+        "green",
+        "blue",
+        "ha"
+    ],
+    "frames": {
+        "red": 4,
+        "green": 6,
+        "blue": 6,
+        "ha": 18
+    },
+    "integrationSeconds": {
+        "red": 300,
+        "green": 300,
+        "blue": 300,
+        "ha": 600
+    },
+    "text": "This northern field of NGC 2264 shows the bright star S Monocerotis and the Fox Fur Nebula."
+}

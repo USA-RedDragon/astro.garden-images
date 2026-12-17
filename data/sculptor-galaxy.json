@@ -1,0 +1,33 @@
+{
+    "title": "Sculptor Galaxy",
+    "annotated": true,
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue",
+        "ha"
+    ],
+    "frames": {
+        "luminance": 28,
+        "red": 12,
+        "green": 10,
+        "blue": 14,
+        "ha": 49
+    },
+    "integrationSeconds": {
+        "luminance": 231.42857142857142,
+        "red": 600,
+        "green": 600,
+        "blue": 514.2857142857143,
+        "ha": 526.530612244898
+    },
+    "totalIntegrationSeconds": {
+        "luminance": 6480,
+        "red": 7200,
+        "green": 6000,
+        "blue": 7200,
+        "ha": 25800
+    },
+    "text": "This field shows the Sculptor Galaxy (NGC 253) and the globular cluster NGC 288."
+}

@@ -1,0 +1,26 @@
+{
+    "title": "Skull and Crossbones Nebula (NGC 2467)",
+    "annotated": true,
+    "filters": [
+        "red",
+        "green",
+        "blue",
+        "ha",
+        "sii"
+    ],
+    "frames": {
+        "red": 14,
+        "green": 11,
+        "blue": 6,
+        "ha": 16,
+        "sii": 35
+    },
+    "integrationSeconds": {
+        "red": 300,
+        "green": 300,
+        "blue": 300,
+        "ha": 600,
+        "sii": 600
+    },
+    "text": "NGC 2467 is a star-forming region also known as the Skull and Crossbones Nebula."
+}

@@ -1,0 +1,29 @@
+{
+    "title": "M15",
+    "annotated": true,
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue"
+    ],
+    "frames": {
+        "luminance": 63,
+        "red": 64,
+        "green": 60,
+        "blue": 49
+    },
+    "integrationSeconds": {
+        "luminance": 292.3809523809524,
+        "red": 288.75,
+        "green": 278,
+        "blue": 290.2040816326531
+    },
+    "totalIntegrationSeconds": {
+        "luminance": 18420,
+        "red": 18480,
+        "green": 16680,
+        "blue": 14220
+    },
+    "text": "Messier 15 is a globular cluster in the constellation Pegasus."
+}

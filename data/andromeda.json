@@ -1,6 +1,33 @@
 {
     "title": "Andromeda Galaxy",
-    "wip": true,
     "annotated": true,
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue",
+        "ha"
+    ],
+    "frames": {
+        "luminance": 289,
+        "red": 241,
+        "green": 174,
+        "blue": 160,
+        "ha": 167
+    },
+    "integrationSeconds": {
+        "luminance": 283.3910034602076,
+        "red": 306.2240663900415,
+        "green": 391.37931034482756,
+        "blue": 393.75,
+        "ha": 600
+    },
+    "totalIntegrationSeconds": {
+        "luminance": 81900,
+        "red": 73800,
+        "green": 68100,
+        "blue": 63000,
+        "ha": 100200
+    },
     "text": "The Andromeda Galaxy is a barred spiral galaxy and is the nearest major galaxy to the Milky Way."
 }

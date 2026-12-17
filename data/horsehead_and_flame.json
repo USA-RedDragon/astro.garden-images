@@ -1,6 +1,26 @@
 {
     "title": "Horsehead and Flame Nebulae",
-    "wip": false,
     "annotated": true,
+    "filters": [
+        "luminance",
+        "red",
+        "green",
+        "blue",
+        "ha"
+    ],
+    "frames": {
+        "luminance": 32,
+        "red": 46,
+        "green": 42,
+        "blue": 48,
+        "ha": 55
+    },
+    "integrationSeconds": {
+        "luminance": 300,
+        "red": 300,
+        "green": 300,
+        "blue": 300,
+        "ha": 600
+    },
     "text": "The Horsehead Nebula (also known as Barnard 33) is a small dark nebula in the constellation Orion, about 1,375 light-years away. The Flame Nebula, designated as NGC 2024, is an emission nebula. It is about 900 to 1,500 light-years away."
 }

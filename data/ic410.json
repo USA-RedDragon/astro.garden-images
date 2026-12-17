@@ -1,0 +1,26 @@
+{
+    "title": "Tadpoles Nebula (IC 410)",
+    "annotated": true,
+    "filters": [
+        "red",
+        "green",
+        "blue",
+        "ha",
+        "oiii"
+    ],
+    "frames": {
+        "red": 26,
+        "green": 19,
+        "blue": 22,
+        "ha": 34,
+        "oiii": 12
+    },
+    "integrationSeconds": {
+        "red": 300,
+        "green": 300,
+        "blue": 300,
+        "ha": 600,
+        "oiii": 600
+    },
+    "text": "IC 410 is an emission nebula with two dense clouds of gas and dust nicknamed the Tadpoles."
+}

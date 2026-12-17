@@ -1,0 +1,29 @@
+{
+    "title": "Crab Nebula",
+    "annotated": true,
+    "filters": [
+        "red",
+        "green",
+        "blue",
+        "ha"
+    ],
+    "frames": {
+        "red": 34,
+        "green": 35,
+        "blue": 35,
+        "ha": 140
+    },
+    "integrationSeconds": {
+        "red": 300,
+        "green": 300,
+        "blue": 300,
+        "ha": 362.14285714285717
+    },
+    "totalIntegrationSeconds": {
+        "red": 10200,
+        "green": 10500,
+        "blue": 10500,
+        "ha": 50700
+    },
+    "text": "The Crab Nebula (M1) is the remnant of a supernova observed in 1054."
+}

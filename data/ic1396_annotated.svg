@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg viewBox="0 0 6016 7296"
+ xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.2" baseProfile="tiny">
+<title>PixInsight SVG Document</title>
+<desc>Generated with PixInsight Core 1.9.4 (x64)</desc>
+<defs>
+</defs>
+<g fill="none" stroke="black" stroke-width="1" fill-rule="evenodd" stroke-linecap="square" stroke-linejoin="bevel" >
+
+<g fill="none" stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="bevel" transform="matrix(1,0,0,1,0,0)"
+font-family="SF Pro Text" font-size="12" font-weight="400" font-style="normal"
+>
+</g>
+
+<g fill="none" stroke="#ffffff" stroke-opacity="0.501961" stroke-width="2.01" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="SF Pro Text" font-size="12" font-weight="400" font-style="normal"
+>
+<polyline fill="none" vector-effect="none" points="7436.34,8618.66 7223.08,8629.86 7009.82,8640.44 6796.55,8650.42 6583.28,8659.79 6370.01,8668.55 6156.74,8676.71 5943.48,8684.27 5730.21,8691.22 5516.94,8697.57 5303.68,8703.31 5090.42,8708.46 4877.18,8713.01 4663.95,8716.96 4450.73,8720.32 4237.52,8723.09 4024.3,8725.28 3811.07,8726.89 3597.8,8727.93 3384.5,8728.41 3171.17,8728.33 2957.81,8727.68 2744.43,8726.47 2531.04,8724.68 2317.65,8722.32 2104.26,8719.38 1890.86,8715.87 1677.46,8711.78 1464.06,8707.11 1250.64,8701.86 1037.22,8696.03 823.799,8689.61 610.372,8682.6 396.946,8674.99 183.526,8666.78 -29.8872,8657.96 -243.293,8648.52 -456.692,8638.48 " />
+<polyline fill="none" vector-effect="none" points="7354.5,7201.74 7145.45,7212.79 6936.41,7223.23 6727.36,7233.08 6518.32,7242.34 6309.27,7251 6100.24,7259.05 5891.22,7266.47 5682.22,7273.25 5473.19,7279.44 5264.03,7284.98 5054.8,7289.87 4845.58,7294.07 4636.4,7297.77 4427.47,7301.14 4218.69,7303.95 4010.08,7305.96 3801.63,7307.31 3592.82,7308.04 3383.49,7308.53 3173.97,7308.69 2964.81,7308.07 2755.83,7306.79 2546.88,7304.98 2337.9,7302.6 2128.91,7299.59 1919.94,7296.03 1710.95,7291.94 1501.81,7287.29 1292.7,7282.1 1083.69,7276.34 874.533,7270.1 665.281,7263.28 455.977,7255.9 246.816,7247.84 37.677,7239.13 -171.484,7229.83 -380.647,7219.96 " />
+<polyline fill="none" vector-effect="none" points="7272.83,5788.08 7068.01,5798.91 6863.19,5809.12 6658.38,5818.74 6453.56,5827.74 6248.74,5836.15 6043.9,5843.97 5839.02,5851.2 5634.06,5857.87 5429.07,5863.92 5224.07,5869.38 5019.09,5874.34 4814.33,5878.68 4609.82,5882.33 4405.08,5885.57 4200.35,5888.17 3995.62,5890.21 3790.93,5891.75 3586.32,5892.76 3381.69,5893.18 3176.98,5892.95 2972.31,5892.11 2767.8,5890.86 2563.16,5888.97 2358.47,5886.24 2153.77,5883.62 1949.05,5880.27 1744.36,5876.23 1539.66,5871.61 1334.89,5866.42 1130.06,5860.67 925.242,5854.36 720.455,5847.44 515.636,5839.9 310.691,5831.81 105.577,5823.26 -99.4392,5814.33 -304.415,5804.85 " />
+<polyline fill="none" vector-effect="none" points="7191.22,4377.9 6990.5,4388.64 6789.78,4398.77 6589.08,4408.32 6388.41,4417.25 6187.81,4425.58 5987.27,4433.28 5786.73,4440.38 5586.09,4446.96 5385.39,4453.12 5184.76,4458.68 4984.13,4463.5 4783.68,4467.74 4583.27,4471.48 4382.72,4474.68 4182.19,4477.36 3981.86,4479.38 3781.47,4480.77 3580.99,4481.92 3380.64,4482.33 3180.28,4482.09 2979.86,4481.58 2779.38,4480.41 2579.01,4478.49 2378.57,4475.82 2178.16,4473.04 1977.77,4469.67 1777.15,4465.71 1576.7,4461.07 1376.24,4455.77 1175.7,4449.81 975.133,4443.45 774.55,4436.7 573.817,4429.16 373.048,4420.96 172.557,4412.56 -27.9737,4403.72 -228.586,4394.3 " />
+<polyline fill="none" vector-effect="none" points="7111.14,2970.12 6914.64,2980.76 6718.15,2990.81 6521.66,3000.28 6325.18,3009.16 6128.71,3017.47 5932.21,3025.21 5735.67,3032.42 5539.09,3039.08 5342.59,3045.15 5146.17,3050.58 4949.82,3055.49 4753.49,3059.88 4557.23,3063.64 4360.92,3066.84 4164.65,3069.51 3968.34,3071.69 3772.03,3073.33 3575.81,3074.33 3379.59,3074.74 3183.24,3074.62 2986.81,3074.01 2790.69,3072.84 2594.58,3070.97 2398.44,3068.47 2202.16,3065.54 2005.8,3062.1 1809.5,3057.84 1613.14,3052.58 1417.07,3047.24 1221.3,3041.75 1024.73,3035.73 827.914,3029.09 631.374,3021.7 434.923,3013.67 238.421,3005.08 41.861,2996 -154.656,2986.39 " />
+<polyline fill="none" vector-effect="none" points="7031.88,1564.03 6839.57,1574.62 6647.23,1584.65 6454.86,1594.13 6262.46,1603.04 6070.03,1611.4 5877.57,1619.19 5685.11,1626.42 5492.68,1633.07 5300.35,1639.11 5108.06,1644.63 4915.83,1649.64 4723.6,1654.14 4531.43,1657.87 4339.22,1660.99 4147.04,1663.64 3955.08,1665.98 3763.28,1667.99 3571.09,1668.95 3378.6,1668.94 3186.41,1668.72 2994.32,1668.09 2802.24,1666.87 2610.13,1665.06 2418.1,1662.74 2226.04,1659.79 2033.78,1656.26 1841.54,1652.17 1649.33,1647.55 1457.18,1642.38 1265,1636.63 1072.65,1630.3 879.935,1623.23 687.865,1615.67 495.983,1607.6 303.661,1599.31 111.116,1590.28 -81.3764,1580.59 " />
+<polyline fill="none" vector-effect="none" points="6952.44,158.629 6764.35,169.062 6576.23,178.945 6388.09,188.28 6199.91,197.066 6011.7,205.308 5823.48,213.014 5635.2,220.216 5446.86,226.925 5258.6,233.046 5070.41,238.553 4882.27,243.471 4694.2,247.793 4506.17,251.517 4318.03,254.741 4129.84,257.483 3941.71,259.716 3753.61,261.403 3565.59,262.474 3377.57,262.91 3189.55,262.709 3001.53,262.012 2813.49,260.861 2625.43,259.171 2437.38,256.94 2249.37,253.825 2061.38,250.149 1873.35,246.072 1685.23,241.606 1497.07,236.54 1308.87,230.743 1120.77,224.418 932.997,217.666 744.911,210.247 556.156,202.11 367.921,193.446 179.686,184.331 -8.86213,174.841 " />
+<polyline fill="none" vector-effect="none" points="7436.34,8618.66 7415.22,8253.05 7394.12,7887.68 7373.03,7522.55 7351.95,7157.64 7330.89,6792.92 7309.84,6428.41 7288.79,6064.12 7267.74,5700.08 7246.67,5336.28 7225.61,4972.71 7204.58,4609.37 7183.63,4246.19 7162.84,3883.15 7142.22,3520.22 7121.71,3157.41 7101.25,2794.74 7080.82,2432.19 7060.39,2069.73 7039.96,1707.33 7019.52,1344.98 6999.08,982.659 6978.6,620.357 6958.09,258.088 6937.52,-104.134 " />
+<polyline fill="none" vector-effect="none" points="5805.92,8688.82 5793.13,8322.9 5780.35,7957.24 5767.6,7591.85 5754.88,7226.82 5742.06,6861.84 5729.25,6496.75 5716.65,6132 5703.72,5767.46 5690.76,5403.4 5678.07,5039.66 5665.41,4676.18 5652.72,4312.95 5640.03,3949.95 5627.71,3586.86 5615.39,3224.06 5602.86,2861.41 5590.43,2498.94 5578.12,2136.5 5565.85,1774.08 5553.57,1411.73 5541.32,1049.31 5529.06,686.77 5516.98,324.184 5505.04,-38.4579 " />
+<polyline fill="none" vector-effect="none" points="4175.69,8723.78 4171.32,8357.54 4166.88,7991.56 4162.31,7625.86 4157.61,7260.44 4152.85,6895.01 4147.76,6530.4 4144.31,6165.11 4139.91,5800.75 4135.56,5436.59 4131.26,5072.87 4126.9,4709.47 4122.49,4346.26 4118.23,3983.23 4113.92,3620.29 4109.89,3257.5 4105.67,2894.82 4101.38,2532.48 4097.13,2170.01 4092.98,1807.66 4088.83,1445.25 4084.61,1082.89 4080.47,720.413 4076.4,357.737 4072.32,-4.83794 " />
+<polyline fill="none" vector-effect="none" points="2544.93,8724.81 2548.99,8358.45 2553.01,7992.35 2556.97,7626.52 2560.96,7260.92 2565.07,6895.42 2569.04,6530.15 2573.25,6165.51 2577.49,5801.02 2581.45,5437.19 2585.43,5073.54 2589.49,4710.09 2593.49,4346.99 2597.37,3984.04 2601.62,3621.08 2605.44,3258.57 2609.22,2895.68 2613.18,2533.2 2617.07,2170.78 2621.09,1808.51 2624.85,1445.81 2628.74,1083.6 2632.64,721.255 2636.58,358.829 2640.53,-3.78853 " />
+<polyline fill="none" vector-effect="none" points="913.454,8692.38 925.983,8326.15 938.556,7960.12 951.209,7594.27 963.953,7228.59 976.574,6863.06 989.137,6497.97 1001.78,6133.37 1014.29,5768.97 1026.85,5404.68 1039.35,5041.08 1051.64,4677.86 1063.74,4314.21 1076.06,3951.27 1088.5,3588.77 1101.24,3225.57 1112.7,2863.22 1124.7,2501.02 1136.71,2138.64 1148.77,1776.33 1160.67,1414 1172.65,1051.56 1184.6,689.22 1196.49,326.659 1208.4,-35.7791 " />
+</g>
+
+<g fill="none" stroke="#ff8080" stroke-opacity="0.501961" stroke-width="8.04" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+>
+<polyline fill="none" vector-effect="none" points="-4506.97,1767.79 7756.32,-6161.22 " />
+</g>
+
+<g fill="none" stroke="#ff8080" stroke-opacity="1" stroke-width="2.01" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="DejaVu Sans" font-size="129" font-weight="400" font-style="normal"
+>
+<ellipse cx="3362.66" cy="3517.25" rx="2654.47" ry="2654.47"/>
+</g>
+
+<g fill="none" stroke="#ff9966" stroke-opacity="1" stroke-width="2.01" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="DejaVu Sans" font-size="129" font-weight="400" font-style="normal"
+>
+<circle cx="5165.89" cy="6608.47" r="15.6145"/>
+<ellipse cx="3356.13" cy="3570.31" rx="2654.47" ry="2654.47"/>
+</g>
+
+<g fill="none" stroke="#bc8f8f" stroke-opacity="1" stroke-width="2.01" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="DejaVu Sans" font-size="129" font-weight="400" font-style="normal"
+>
+<ellipse cx="7.88278" cy="6634.5" rx="362.849" ry="362.849"/>
+<ellipse cx="4783.3" cy="6402.12" rx="817.284" ry="817.284"/>
+<ellipse cx="4242.71" cy="4994.41" rx="156.769" ry="156.769"/>
+<circle cx="3210.86" cy="4524.95" r="288.764"/>
+<circle cx="6002.19" cy="3393.65" r="288.764"/>
+<circle cx="4733.47" cy="3267.67" r="172.751"/>
+<circle cx="1468.05" cy="2770.27" r="189.702"/>
+<ellipse cx="3969.17" cy="1556.38" rx="172.751" ry="172.751"/>
+</g>
+
+<g fill="none" stroke="#ffd700" stroke-opacity="1" stroke-width="2.01" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="DejaVu Sans" font-size="129" font-weight="400" font-style="normal"
+>
+<polyline fill="none" vector-effect="none" points="2244.58,1135.4 2254.63,1135.4 " />
+<polyline fill="none" vector-effect="none" points="2279.73,1135.4 2269.68,1135.4 " />
+<polyline fill="none" vector-effect="none" points="2262.16,1152.97 2262.16,1142.92 " />
+<polyline fill="none" vector-effect="none" points="2262.16,1117.82 2262.16,1127.87 " />
+</g>
+
+<g fill="none" stroke="#ffd700" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="DejaVu Sans" font-size="56" font-weight="400" font-style="normal"
+>
+<text fill="#ffd700" fill-opacity="1" stroke="none" xml:space="preserve" x="2183.66" y="1115.81" font-family="DejaVu Sans" font-size="56" font-weight="400" font-style="normal"
+ >μ </text>
+<text fill="#ffd700" fill-opacity="1" stroke="none" xml:space="preserve" x="2237.08" y="1115.81" font-family="DejaVu Sans" font-size="56" font-weight="400" font-style="normal"
+ >Cep</text>
+<text fill="#ffd700" fill-opacity="1" stroke="none" xml:space="preserve" x="2180.66" y="1198.98" font-family="DejaVu Sans" font-size="56" font-weight="400" font-style="normal"
+ >Erakis</text>
+</g>
+
+<g fill="none" stroke="#ff8080" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="DejaVu Sans" font-size="64" font-weight="400" font-style="normal"
+>
+<text fill="#ff8080" fill-opacity="1" stroke="none" xml:space="preserve" x="3254.16" y="3497.67" font-family="DejaVu Sans" font-size="64" font-weight="400" font-style="normal"
+ >IC1396</text>
+</g>
+
+<g fill="none" stroke="#ff9966" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+>
+<text fill="#ff9966" fill-opacity="1" stroke="none" xml:space="preserve" x="5185.47" y="6627.47" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >Sh2-128</text>
+<text fill="#ff9966" fill-opacity="1" stroke="none" xml:space="preserve" x="3375.7" y="3589.31" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >Sh2-131</text>
+</g>
+
+<g fill="none" stroke="#f08080" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="DejaVu Sans" font-size="40" font-weight="400" font-style="normal"
+>
+<text fill="#f08080" fill-opacity="1" stroke="none" xml:space="preserve" x="27.4531" y="6650" font-family="DejaVu Sans" font-size="40" font-weight="400" font-style="normal"
+ >LDN 1109</text>
+<text fill="#f08080" fill-opacity="1" stroke="none" xml:space="preserve" x="4802.88" y="6417.62" font-family="DejaVu Sans" font-size="40" font-weight="400" font-style="normal"
+ >LDN 1083</text>
+<text fill="#f08080" fill-opacity="1" stroke="none" xml:space="preserve" x="4262.28" y="5009.91" font-family="DejaVu Sans" font-size="40" font-weight="400" font-style="normal"
+ >LDN 1090</text>
+<text fill="#f08080" fill-opacity="1" stroke="none" xml:space="preserve" x="3230.44" y="4540.45" font-family="DejaVu Sans" font-size="40" font-weight="400" font-style="normal"
+ >LDN 1101</text>
+<text fill="#f08080" fill-opacity="1" stroke="none" xml:space="preserve" x="5789.59" y="3409.15" font-family="DejaVu Sans" font-size="40" font-weight="400" font-style="normal"
+ >LDN 1086</text>
+<text fill="#f08080" fill-opacity="1" stroke="none" xml:space="preserve" x="4753.05" y="3283.17" font-family="DejaVu Sans" font-size="40" font-weight="400" font-style="normal"
+ >LDN 1093</text>
+<text fill="#f08080" fill-opacity="1" stroke="none" xml:space="preserve" x="1487.63" y="2785.77" font-family="DejaVu Sans" font-size="40" font-weight="400" font-style="normal"
+ >LDN 1129</text>
+<text fill="#f08080" fill-opacity="1" stroke="none" xml:space="preserve" x="3988.75" y="1571.88" font-family="DejaVu Sans" font-size="40" font-weight="400" font-style="normal"
+ >LDN 1116</text>
+</g>
+
+<g fill="none" stroke="#ffffff" stroke-opacity="1" stroke-width="1" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" transform="matrix(1,0,0,1,0,0)"
+font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+>
+<text fill="#ffffff" fill-opacity="1" stroke="none" xml:space="preserve" x="4140.98" y="5944.82" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >+56°15′</text>
+<text fill="#ffffff" fill-opacity="1" stroke="none" xml:space="preserve" x="4124.08" y="4534.01" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >+57°</text>
+<text fill="#ffffff" fill-opacity="1" stroke="none" xml:space="preserve" x="4107.73" y="3126.19" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >+57°45′</text>
+<text fill="#ffffff" fill-opacity="1" stroke="none" xml:space="preserve" x="4091.34" y="1720.34" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >+58°30′</text>
+<text fill="#ffffff" fill-opacity="1" stroke="none" xml:space="preserve" x="4075.28" y="314.184" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >+59°15′</text>
+<text fill="#ffffff" fill-opacity="1" stroke="none" xml:space="preserve" x="5706.83" y="5855.57" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >21ʰ30ᵐ</text>
+<text fill="#ffffff" fill-opacity="1" stroke="none" xml:space="preserve" x="4140.98" y="5888.82" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >21ʰ36ᵐ</text>
+<text fill="#ffffff" fill-opacity="1" stroke="none" xml:space="preserve" x="2576.47" y="5889.13" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >21ʰ42ᵐ</text>
+<text fill="#ffffff" fill-opacity="1" stroke="none" xml:space="preserve" x="1011.27" y="5857.08" font-family="DejaVu Sans" font-size="48" font-weight="400" font-style="normal"
+ >21ʰ48ᵐ</text>
+</g>
+</g>
+</svg>
